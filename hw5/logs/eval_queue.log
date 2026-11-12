@@ -1,0 +1,22 @@
+17:55 evals/base exit 0 (EngineCore pid=613257) INFO 11-10 17:55:08 [core.py:1289] Shutdown complete
+17:57 evals/smoke_step4 exit 0 (EngineCore pid=614875) INFO 11-10 17:57:39 [core.py:1289] Shutdown complete
+20:16 evals/rl2_grpo_partial/step_100 exit 0 BFCL overall 0.7987  val exact 0.7176  val macro 0.7060
+20:18 evals/rl2_grpo_partial/step_20 exit 0 BFCL overall 0.8013  val exact 0.7221  val macro 0.7214
+20:20 evals/rl2_grpo_partial/step_40 exit 0 BFCL overall 0.8133  val exact 0.7235  val macro 0.7209
+20:22 evals/rl2_grpo_partial/step_60 exit 0 BFCL overall 0.8240  val exact 0.7118  val macro 0.7108
+20:25 evals/rl2_grpo_partial/step_80 exit 0 BFCL overall 0.8293  val exact 0.7147  val macro 0.7132
+20:35 evals/rl1_grpo_exact/step_20 exit 0 BFCL overall 0.7880  val exact 0.7132  val macro 0.7084
+20:37 evals/rl1_grpo_exact/step_40 exit 0 BFCL overall 0.7987  val exact 0.6882  val macro 0.6757
+20:39 evals/rl1_grpo_exact/step_60 exit 0 BFCL overall 0.7693  val exact 0.6721  val macro 0.6612
+20:41 evals/rl1_grpo_exact/step_80 exit 0 BFCL overall 0.7960  val exact 0.7000  val macro 0.6999
+20:43 evals/rl1_grpo_exact/step_100 exit 0 BFCL overall 0.7867  val exact 0.7029  val macro 0.6952
+21:45 evals/rl3_dapo_exact/step_20 exit 0 BFCL overall 0.7853  val exact 0.7132  val macro 0.7116
+21:47 evals/rl3_dapo_exact/step_40 exit 0 BFCL overall 0.8413  val exact 0.7324  val macro 0.7298
+21:49 evals/rl3_dapo_exact/step_60 exit 0 BFCL overall 0.8253  val exact 0.7353  val macro 0.7344
+21:51 evals/rl3_dapo_exact/step_80 exit 0 BFCL overall 0.7787  val exact 0.7250  val macro 0.7203
+21:54 evals/rl3_dapo_exact/step_100 exit 0 BFCL overall 0.7613  val exact 0.7221  val macro 0.7114
+22:11 evals/rl4_grpo_exact_nofilter/step_20 exit 0 BFCL overall 0.7547  val exact 0.7309  val macro 0.7251
+22:14 evals/rl4_grpo_exact_nofilter/step_40 exit 0 BFCL overall 0.8000  val exact 0.7235  val macro 0.7118
+22:17 evals/rl4_grpo_exact_nofilter/step_60 exit 0 BFCL overall 0.7973  val exact 0.7206  val macro 0.7125
+22:19 evals/rl4_grpo_exact_nofilter/step_80 exit 0 BFCL overall 0.8080  val exact 0.7382  val macro 0.7311
+22:22 evals/rl4_grpo_exact_nofilter/step_100 exit 0 BFCL overall 0.7507  val exact 0.7500  val macro 0.7484

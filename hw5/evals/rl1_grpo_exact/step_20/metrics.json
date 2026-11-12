@@ -1,0 +1,48 @@
+{
+  "overall": 0.788,
+  "groups": {
+    "simple": 0.8,
+    "multiple": 0.76,
+    "parallel": 0.8,
+    "parallel_multiple": 0.84,
+    "irrelevance": 0.74
+  },
+  "categories": {
+    "simple": {
+      "correct": 40,
+      "total": 50,
+      "accuracy": 0.8
+    },
+    "multiple": {
+      "correct": 64,
+      "total": 75,
+      "accuracy": 0.8533333333333334
+    },
+    "live_multiple": {
+      "correct": 50,
+      "total": 75,
+      "accuracy": 0.6666666666666666
+    },
+    "parallel": {
+      "correct": 40,
+      "total": 50,
+      "accuracy": 0.8
+    },
+    "parallel_multiple": {
+      "correct": 42,
+      "total": 50,
+      "accuracy": 0.84
+    },
+    "irrelevance": {
+      "correct": 20,
+      "total": 25,
+      "accuracy": 0.8
+    },
+    "live_irrelevance": {
+      "correct": 17,
+      "total": 25,
+      "accuracy": 0.68
+    }
+  },
+  "model": "runs/rl1_grpo_exact/checkpoints/step_20"
+}

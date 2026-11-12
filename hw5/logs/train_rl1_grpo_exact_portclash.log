@@ -1,0 +1,74 @@
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 1644.87it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/617 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 89/617 [00:00<00:00, 884.39it/s]Loading weights:  29%|██▉       | 178/617 [00:00<00:00, 783.91it/s]Loading weights:  42%|████▏     | 258/617 [00:00<00:00, 756.49it/s]Loading weights:  55%|█████▌    | 340/617 [00:00<00:00, 777.41it/s]Loading weights:  85%|████████▍ | 523/617 [00:00<00:00, 1131.88it/s]Loading weights: 100%|██████████| 617/617 [00:00<00:00, 1088.48it/s]
+[transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Traceback (most recent call last):
+  File "/home/edu/radilkhanova_hw5/train.py", line 213, in <module>
+    main()
+  File "/home/edu/radilkhanova_hw5/train.py", line 196, in main
+    trainer = GRPOTrainer(
+              ^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/trl/trainer/grpo_trainer.py", line 1107, in __init__
+    self.vllm_generation = VLLMGeneration(
+                           ^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/trl/generation/vllm_generation.py", line 287, in __init__
+    self._init_vllm()
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/trl/generation/vllm_generation.py", line 347, in _init_vllm
+    self.llm = LLM(
+               ^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 349, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 170, in from_engine_args
+    return cls(
+           ^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 104, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 104, in make_client
+    return InprocClient(vllm_config, executor_class, log_stats)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 286, in __init__
+    self.engine_core = EngineCore(*args, **kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 121, in __init__
+    self.model_executor = executor_class(vllm_config)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+    self._init_executor()
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/executor/uniproc_executor.py", line 172, in _init_executor
+    super()._init_executor()
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/executor/uniproc_executor.py", line 60, in _init_executor
+    self.driver_worker.init_device()
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/worker/worker_base.py", line 325, in init_device
+    self.worker.init_device()  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py", line 280, in init_device
+    init_worker_distributed_environment(
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py", line 1140, in init_worker_distributed_environment
+    init_distributed_environment(
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/vllm/distributed/parallel_state.py", line 1444, in init_distributed_environment
+    torch.distributed.init_process_group(
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 83, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 97, in wrapper
+    func_return = func(*args, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 1831, in init_process_group
+    store, rank, world_size = next(rendezvous_iterator)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/torch/distributed/rendezvous.py", line 280, in _env_rendezvous_handler
+    store = _create_c10d_store(
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/edu/radilkhanova_hw5/venv/lib/python3.12/site-packages/torch/distributed/rendezvous.py", line 199, in _create_c10d_store
+    return TCPStore(
+           ^^^^^^^^^
+torch.distributed.DistNetworkError: The server socket has failed to listen on any local network address. port: 29500, useIpv6: false, code: -98, name: EADDRINUSE, message: address already in use

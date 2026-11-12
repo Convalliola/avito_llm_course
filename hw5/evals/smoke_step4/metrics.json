@@ -1,0 +1,48 @@
+{
+  "overall": 0.6920000000000001,
+  "groups": {
+    "simple": 0.68,
+    "multiple": 0.8,
+    "parallel": 0.56,
+    "parallel_multiple": 0.8,
+    "irrelevance": 0.6200000000000001
+  },
+  "categories": {
+    "simple": {
+      "correct": 34,
+      "total": 50,
+      "accuracy": 0.68
+    },
+    "multiple": {
+      "correct": 63,
+      "total": 75,
+      "accuracy": 0.84
+    },
+    "live_multiple": {
+      "correct": 57,
+      "total": 75,
+      "accuracy": 0.76
+    },
+    "parallel": {
+      "correct": 28,
+      "total": 50,
+      "accuracy": 0.56
+    },
+    "parallel_multiple": {
+      "correct": 40,
+      "total": 50,
+      "accuracy": 0.8
+    },
+    "irrelevance": {
+      "correct": 17,
+      "total": 25,
+      "accuracy": 0.68
+    },
+    "live_irrelevance": {
+      "correct": 14,
+      "total": 25,
+      "accuracy": 0.56
+    }
+  },
+  "model": "runs/smoke/checkpoints/step_4"
+}

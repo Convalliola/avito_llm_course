@@ -1,0 +1,48 @@
+{
+  "overall": 0.7853333333333333,
+  "groups": {
+    "simple": 0.78,
+    "multiple": 0.7866666666666666,
+    "parallel": 0.8,
+    "parallel_multiple": 0.82,
+    "irrelevance": 0.74
+  },
+  "categories": {
+    "simple": {
+      "correct": 39,
+      "total": 50,
+      "accuracy": 0.78
+    },
+    "multiple": {
+      "correct": 64,
+      "total": 75,
+      "accuracy": 0.8533333333333334
+    },
+    "live_multiple": {
+      "correct": 54,
+      "total": 75,
+      "accuracy": 0.72
+    },
+    "parallel": {
+      "correct": 40,
+      "total": 50,
+      "accuracy": 0.8
+    },
+    "parallel_multiple": {
+      "correct": 41,
+      "total": 50,
+      "accuracy": 0.82
+    },
+    "irrelevance": {
+      "correct": 20,
+      "total": 25,
+      "accuracy": 0.8
+    },
+    "live_irrelevance": {
+      "correct": 17,
+      "total": 25,
+      "accuracy": 0.68
+    }
+  },
+  "model": "runs/rl3_dapo_exact/checkpoints/step_20"
+}

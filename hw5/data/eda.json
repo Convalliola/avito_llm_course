@@ -1,0 +1,107 @@
+{
+  "toolace_revision": "6bda777c88d21e5a204703c1ee45597a8fa4f734",
+  "dialogs": 11300,
+  "turns_per_dialog": {
+    "2": 10500,
+    "4": 6,
+    "6": 262,
+    "8": 232,
+    "10": 207,
+    "12": 93
+  },
+  "roles": {
+    "user": 12452,
+    "assistant": 13819,
+    "tool": 1367
+  },
+  "assistant_turns": {
+    "assistant_call": 9844,
+    "calls_total": 17853,
+    "assistant_text_after_tool": 1009,
+    "assistant_text_after_user": 2050
+  },
+  "tools_per_dialog": {
+    "50": 3,
+    "90": 6,
+    "99": 8,
+    "100": 9
+  },
+  "unique_tool_names": 16144,
+  "tool_names_with_space_share": 0.587,
+  "param_types": {
+    "string": 51228,
+    "number": 10081,
+    "integer": 7340,
+    "array": 2186,
+    "object": 1766,
+    "boolean": 1365,
+    "['integer', 'null']": 44,
+    "['string', 'null']": 28,
+    "['integer', 'string']": 11,
+    "['string', 'integer']": 6,
+    "['number', 'string']": 4,
+    "['number', 'null']": 3
+  },
+  "drops": {
+    "summary_after_tool": 1009,
+    "unparsable_call": 132,
+    "empty_answer": 5,
+    "no_tools_json": 735,
+    "duplicate": 36,
+    "prompt_too_long": 29
+  },
+  "examples_before_filter": 11889,
+  "examples_kept": 11824,
+  "prompt_tokens": {
+    "50": 698,
+    "90": 1185,
+    "99": 1824,
+    "100": 2560
+  },
+  "answer_tokens_call": {
+    "50": 69,
+    "90": 201,
+    "99": 396,
+    "100": 1239
+  },
+  "answer_tokens_no_call": {
+    "50": 57,
+    "90": 291,
+    "99": 487,
+    "100": 816
+  },
+  "category_all": {
+    "multiple": 4300,
+    "parallel_multiple": 2074,
+    "no_call": 2028,
+    "parallel": 1980,
+    "simple": 1442
+  },
+  "multi_turn_share": 0.12,
+  "train": {
+    "examples": 11144,
+    "dialogs": 9810,
+    "category": {
+      "multiple": 4052,
+      "parallel_multiple": 1966,
+      "no_call": 1898,
+      "parallel": 1870,
+      "simple": 1358
+    }
+  },
+  "val": {
+    "examples": 680,
+    "dialogs": 600,
+    "category": {
+      "multiple": 248,
+      "no_call": 130,
+      "parallel": 110,
+      "parallel_multiple": 108,
+      "simple": 84
+    }
+  },
+  "bfcl_overlap": {
+    "same_user_query": 0,
+    "same_function_names": 14
+  }
+}

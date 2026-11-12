@@ -1,0 +1,19 @@
+@page { size: A4; margin: 14mm 13mm; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 10.5pt; line-height: 1.42; color: #1a1a1a;
+       max-width: none; margin: 0; padding: 0; }
+header#title-block-header h1.title { font-size: 20pt; margin: 0 0 10px; }
+h1 { font-size: 15pt; margin: 20px 0 8px; border-bottom: 1px solid #ccc; padding-bottom: 3px; }
+h2 { font-size: 12.5pt; margin: 16px 0 6px; }
+h3 { font-size: 11pt; margin: 14px 0 4px; }
+p, li { text-align: left; }
+code { font-family: Menlo, monospace; font-size: 8.8pt; background: #f3f3f3; padding: 0 2px; border-radius: 2px; }
+table { border-collapse: collapse; margin: 8px 0 12px; font-size: 9pt; }
+th, td { border: 1px solid #c8c8c8; padding: 3px 6px; }
+th { background: #eef1f5; }
+tr:nth-child(even) td { background: #fafafa; }
+figure { margin: 8px 0 12px; page-break-inside: avoid; }
+img { max-width: 100%; }
+figcaption { font-size: 9pt; color: #555; text-align: center; }
+math[display="block"] { margin: 6px 0; }
+table { page-break-inside: auto; }
+tr { page-break-inside: avoid; }

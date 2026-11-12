@@ -1,0 +1,143 @@
+{
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "Get Weather",
+    "description": "Weather forecast",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "city": {
+       "type": "string"
+      },
+      "days": {
+       "type": "integer",
+       "default": 1
+      },
+      "units": {
+       "type": "string",
+       "default": "metric"
+      }
+     },
+     "required": [
+      "city"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "Get Time",
+    "description": "Local time",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "city": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "city"
+     ]
+    }
+   }
+  }
+ ],
+ "ground_truth_parallel": [
+  {
+   "Get Weather": {
+    "city": "Paris",
+    "days": 3
+   }
+  },
+  {
+   "Get Weather": {
+    "city": "London",
+    "days": 3
+   }
+  }
+ ],
+ "cases": [
+  {
+   "case": "параллельный, точный ответ",
+   "valid": true,
+   "exact": 1.0,
+   "partial": 1.0
+  },
+  {
+   "case": "другой порядок вызовов, регистр",
+   "valid": true,
+   "exact": 1.0,
+   "partial": 1.0
+  },
+  {
+   "case": "лишний аргумент со значением по умолчанию",
+   "valid": true,
+   "exact": 1.0,
+   "partial": 1.0
+  },
+  {
+   "case": "один вызов из двух",
+   "valid": true,
+   "exact": 0.0,
+   "partial": 0.4
+  },
+  {
+   "case": "неверный аргумент days",
+   "valid": true,
+   "exact": 0.0,
+   "partial": 0.7
+  },
+  {
+   "case": "не та функция",
+   "valid": true,
+   "exact": 0.0,
+   "partial": 0.0
+  },
+  {
+   "case": "текст вместо вызова",
+   "valid": true,
+   "exact": 0.0,
+   "partial": 0.0
+  },
+  {
+   "case": "незакрытый тег",
+   "valid": false,
+   "exact": 0.0,
+   "partial": 0.0
+  },
+  {
+   "case": "обрезан по длине",
+   "valid": false,
+   "exact": 0.0,
+   "partial": 0.0
+  },
+  {
+   "case": "вызов не нужен, ответ текстом",
+   "valid": true,
+   "exact": 1.0,
+   "partial": 1.0
+  },
+  {
+   "case": "вызов не нужен, но модель вызвала",
+   "valid": true,
+   "exact": 0.0,
+   "partial": 0.0
+  }
+ ],
+ "texts": [
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=Get Weather>\n<parameter=city>\nLondon\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>",
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nlondon\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>",
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n3\n</parameter>\n<parameter=units>\nmetric\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=Get Weather>\n<parameter=city>\nLondon\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>",
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>",
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n2\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=Get Weather>\n<parameter=city>\nLondon\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>",
+  "<tool_call>\n<function=Get Time>\n<parameter=city>\nParis\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=Get Time>\n<parameter=city>\nLondon\n</parameter>\n</function>\n</tool_call>",
+  "The weather in Paris is usually mild.",
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n",
+  "<tool_call>\n<function=Get Weather>\n<parameter=city>\nParis\n</parameter>\n<parameter=days>\n3\n</parameter>\n</function>\n</tool_call>",
+  "Could you tell me which city you mean?",
+  "<tool_call>\n<function=Get Time>\n<parameter=city>\nParis\n</parameter>\n</function>\n</tool_call>"
+ ]
+}

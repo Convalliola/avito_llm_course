@@ -1,0 +1,17 @@
+# те же версии, что в Dockerfile, но torch и vllm в сборках под CUDA 12.9 (драйвер 570 не поддерживает CUDA 13 с PyPI)
+--extra-index-url https://download.pytorch.org/whl/cu129
+torch==2.11.0+cu129
+torchvision==0.26.0+cu129
+torchaudio==2.11.0+cu129
+vllm @ https://github.com/vllm-project/vllm/releases/download/v0.22.0/vllm-0.22.0%2Bcu129-cp38-abi3-manylinux_2_28_x86_64.whl
+trl==1.16.0
+transformers==5.9.0
+peft==0.18.1
+datasets==4.7.0
+accelerate==1.10.1
+flash-linear-attention==0.4.1
+bfcl-eval==2026.3.23
+soundfile==0.14.0
+scipy==1.16.2
+pandas
+matplotlib

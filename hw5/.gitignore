@@ -1,0 +1,6 @@
+# собираются prepare_data.py
+data/train.jsonl
+data/val.jsonl
+report/report.html
+__pycache__/
+.DS_Store
