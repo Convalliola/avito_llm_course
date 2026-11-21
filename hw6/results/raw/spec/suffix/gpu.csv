@@ -1,0 +1,2 @@
+uuid, name, driver_version, memory.total [MiB]
+GPU-c4de1427-10ed-ec94-f2e7-89ad803c3edc, NVIDIA A100-SXM4-80GB, 570.86.15, 81920 MiB
