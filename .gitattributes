@@ -1,0 +1,2 @@
+hw7/artifacts_compression_hw/quantized/awq_massive/*.safetensors filter=lfs diff=lfs merge=lfs -text
+hw7/artifacts_compression_hw/student_sft/*.safetensors filter=lfs diff=lfs merge=lfs -text
