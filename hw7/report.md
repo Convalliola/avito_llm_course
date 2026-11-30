@@ -54,4 +54,7 @@
 При повторном выполнении ноутбука новый прогон сохраняется в repeat_* внутри artifacts_compression_hw. Выборка dev и train фиксируются seed 42. Использованы ревизии Qwen3-1.7B `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e` и Qwen3-32B `9216db5781bf21249d130ec9da846c4624c16137`. Для пересчета метрик нужно передать поля prediction и gold сохраненных dev предсказаний в compute_metrics с перечнями классов MASSIVE. Версии библиотек лежат в artifacts_compression_hw/environment.json
 
 ## Чекпоинты
+
+Чекпоинт лежит на учебной ВМ edu@82.202.141.176 в папке /home/edu/radilkhanova_hw7/artifacts_compression_hw/quantized/awq_massive/
+
 Выбрала AWQ W4A16 с симметричной квантизацией весов и размером группы 128. Для калибровки взяла 64 запроса из MASSIVE train. На 256 запросах dev модель набрала quality 0,1562, это лучший результат среди int4 моделей.
